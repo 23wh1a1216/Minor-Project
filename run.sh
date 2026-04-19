@@ -1,0 +1,15 @@
+#!/bin/bash
+# Run from anywhere — paths are resolved automatically
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+echo ""
+echo "  Handwriting Feedback App"
+echo "  ========================"
+echo "  App folder: $SCRIPT_DIR"
+echo ""
+echo "  Installing dependencies..."
+pip install -r "$SCRIPT_DIR/requirements.txt"
+echo ""
+echo "  Starting server at http://localhost:5000"
+echo "  Press Ctrl+C to stop."
+echo ""
+python "$SCRIPT_DIR/src/app.py"
